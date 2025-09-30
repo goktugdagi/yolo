@@ -1,0 +1,10 @@
+video_path: "Videos/cars.mp4"
+weights_path: "weights/yolov8l.pt"
+vehicle_classes: ["car", "truck", "bus", "motorbike"]
+conf_thresh: 0.5
+roi_polygon_file: "configs/polygon.yaml"
+count_line: [400, 297, 673, 297]
+overlay:
+  show_ids: true
+  show_count: true
+device: auto

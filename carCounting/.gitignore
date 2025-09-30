@@ -1,0 +1,27 @@
+# venv & cache
+.venv/
+**/__pycache__/
+*.pyc
+
+# media & big files
+Videos/
+**/*.mp4
+**/*.avi
+**/*.mkv
+
+# weights
+weights/*.pt
+
+
+# Ultralytics/Runs & outputs
+**/runs/
+**/outputs/
+
+# IDE
+.vscode/
+.idea/
+
+# misc
+.DS_Store
+Thumbs.db
+.env
